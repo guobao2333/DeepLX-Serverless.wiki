@@ -26,14 +26,14 @@ Please note that if you are unable to pass `Authorization`, you can also use **U
 | `text` | `string` | `true` | The text you want to translate.
 | `source_lang` | `string` | `true` | The language country code of the source text.
 | `target_lang` | `string` | `true` | The language country code you want to translate to.
-| `alt_count` | `int` | `false` | The number of alternative translations you want to obtain. (max 1~3)
+| `alt_count` | `int` | `false` | The number of alternative translations you want to obtain. (**max 1~3**)
 
 ### Response
 
 ```json
 {
   "code": 200,
-  "data": "Hello, world!",
+  "data": "你好，世界！",
   "id": 1145141919,
   "method": "Free",
   "source_lang": "zh",

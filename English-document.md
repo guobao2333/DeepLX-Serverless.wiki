@@ -28,6 +28,22 @@ Please note that if you are unable to pass `Authorization`, you can also use **U
 | `target_lang` | `string` | `true` | The language country code you want to translate to.
 | `alt_count` | `int` | `false` | The number of alternative translations you want to obtain. (**max 1~3**)
 
+### Request Example
+
+> [!IMPORTANT]
+> **You need to change `YOUR-DOMAIN` to the domain name or IP where this service is deployed! !**
+
+```bash
+curl --location --request POST 'https://YOUR-DOMAIN/translate' \
+--header 'Content-Type: application/json' \
+--data-raw '{
+    "text": "你好，世界！",
+    "source_lang": "zh",
+    "target_lang": "en",
+    "alt_count": 3
+}'
+```
+
 ### Response
 
 ```json

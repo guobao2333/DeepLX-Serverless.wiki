@@ -24,7 +24,7 @@ Please note that if you are unable to pass `Authorization`, you can also use **U
 | Parameter | Type | Required | Description |
 | --- | :---: | :---: | --- |
 | `text` | `string` | `true` | The text you want to translate.
-| `source_lang` | `string` | `true` | The language country code of the source text.
+| `source_lang` | `string` | `false` | The language country code of the source text. (**default `auto`**)
 | `target_lang` | `string` | `true` | The language country code you want to translate to.
 | `alt_count` | `int` | `false` | The number of alternative translations you want to obtain. (**max 1~3**)
 

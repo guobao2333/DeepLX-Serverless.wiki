@@ -22,14 +22,14 @@ Please note that if you are unable to pass `Authorization`, you can also use **U
 | Parameter | Type | Required | Description |
 | --- | :---: | :---: | --- |
 | `text` | `string` | `true` | The text you want to translate.
-| `source_lang` | `string` | `false` | The language country code of the source text. (**default `auto`**)
+| `source_lang` | `string` | `false` | The language country code of the source text.
 | `target_lang` | `string` | `true` | The language country code you want to translate to.
-| `alt_count` | `int` | `false` | The number of alternative translations you want to obtain. (**max 1~3**)
+| `alt_count` | `number(int)` | `false` | The number of alternative translations you want to obtain. (**max 3**)
 
 ### Request Example
 
 > [!IMPORTANT]
-> **You need to change `YOUR-DOMAIN` to the domain name or IP where this service is deployed! !**
+> **You need to change `YOUR-DOMAIN` to the `host` or `IP` where this service is deployed!**
 
 ```bash
 curl --location --request POST 'https://YOUR-DOMAIN/translate' \
@@ -38,7 +38,7 @@ curl --location --request POST 'https://YOUR-DOMAIN/translate' \
     "text": "你好，世界！",
     "source_lang": "zh",
     "target_lang": "en",
-    "alt_count": 3
+    "alt_count": 2
 }'
 ```
 
@@ -47,11 +47,11 @@ curl --location --request POST 'https://YOUR-DOMAIN/translate' \
 ```json
 {
   "code": 200,
-  "data": "你好，世界！",
+  "data": "Hello world!",
   "id": 1145141919,
   "method": "Free",
   "source_lang": "zh",
   "target_lang": "en",
-  "alternatives": [ "Hello, World!", "Hello world!", "Hi, world!" ]
+  "alternatives": [ "Hello, World!", "Hi, world!" ]
 }
 ```

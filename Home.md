@@ -6,11 +6,12 @@
 
 ## 概述
 
-DeepLX Serverless是一个对接DeepL网页版翻译接口，无需令牌即可免费使用的项目，利用Serverless的特性避免`Error 429`
+DeepLX Serverless是一个对接DeepL网页版翻译接口，无需令牌即可免费使用的项目，利用Serverless的特性减少`Error 429`
 
 ## 文档
 
 * API 参数：[English](./API-Parameters) | [简体中文](./API-%E5%8F%82%E6%95%B0)
+* 方法调用：[English](./Function-Call) | [简体中文](./%E5%87%BD%E6%95%B0%E8%B0%83%E7%94%A8)
 
 ## 联系我们
 

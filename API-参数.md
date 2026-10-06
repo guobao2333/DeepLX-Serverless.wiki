@@ -24,7 +24,6 @@ Please note that if you are unable to pass `Authorization`, you can also use **U
 | `text` | `string` | `true` | 需要翻译的文本。
 | `source_lang` | `string` | `false` | 源语言的语言国家代码。
 | `target_lang` | `string` | `true` | 目标语言的语言国家代码。
-| `alt_count` | `number(int)` | `false` | 替代翻译的数量。(**最多3个**)
 
 ### 请求示例
 
@@ -37,8 +36,7 @@ curl --location --request POST 'https://YOUR-DOMAIN/translate' \
 --data-raw '{
     "text": "你好，世界！",
     "source_lang": "zh",
-    "target_lang": "en",
-    "alt_count": 2
+    "target_lang": "en"
 }'
 ```
 
@@ -52,6 +50,6 @@ curl --location --request POST 'https://YOUR-DOMAIN/translate' \
   "method": "Free",
   "source_lang": "zh",
   "target_lang": "en",
-  "alternatives": [ "Hello, World!", "Hi, world!" ]
+  "alternatives": []
 }
 ```

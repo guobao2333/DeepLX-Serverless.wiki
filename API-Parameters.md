@@ -24,7 +24,6 @@ Please note that if you are unable to pass `Authorization`, you can also use **U
 | `text` | `string` | `true` | The text you want to translate.
 | `source_lang` | `string` | `false` | The language country code of the source text.
 | `target_lang` | `string` | `true` | The language country code you want to translate to.
-| `alt_count` | `number(int)` | `false` | The number of alternative translations you want to obtain. (**max 3**)
 
 ### Request Example
 
@@ -37,8 +36,7 @@ curl --location --request POST 'https://YOUR-DOMAIN/translate' \
 --data-raw '{
     "text": "你好，世界！",
     "source_lang": "zh",
-    "target_lang": "en",
-    "alt_count": 2
+    "target_lang": "en"
 }'
 ```
 
@@ -52,6 +50,6 @@ curl --location --request POST 'https://YOUR-DOMAIN/translate' \
   "method": "Free",
   "source_lang": "zh",
   "target_lang": "en",
-  "alternatives": [ "Hello, World!", "Hi, world!" ]
+  "alternatives": []
 }
 ```

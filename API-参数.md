@@ -1,9 +1,3 @@
-欢迎来到 DeepLX-Serverless 的项目文档！如有错误，请帮助我们改进！
-
-模拟在iOS的DeepL客户端上发起的翻译请求。虽然无限制，但在一定时间内频繁请求会导致429错误，不过Serverless可以很好的规避这个问题，一般来说不用担心。
-
----
-
 ## `/translate`
 
 ### 方法：**`POST`**
@@ -31,7 +25,7 @@ Please note that if you are unable to pass `Authorization`, you can also use **U
 > **你需要修改`YOUR-DOMAIN`为部署此服务的域名或IP！！**
 
 ```bash
-curl --location --request POST 'https://YOUR-DOMAIN/translate' \
+curl --request POST 'https://YOUR-DOMAIN/translate' \
 --header 'Content-Type: application/json' \
 --data-raw '{
     "text": "你好，世界！",

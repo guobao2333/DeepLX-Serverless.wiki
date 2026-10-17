@@ -1,9 +1,3 @@
-Welcome to the DeepLX-Serverless wiki! If there are any mistakes, please help us improve them!
-
-Simulate the DeepL iOS client to initiate translation requests. Unlimited, but frequent requests within a certain period of time will result in a 429 error.
-
----
-
 ## `/translate`
 
 ### Method: **`POST`**
